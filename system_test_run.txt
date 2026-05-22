@@ -1,0 +1,11 @@
+Passenger added successfully.
+Passenger added successfully.
+Passenger added successfully.
+Flight added successfully.
+Flight added successfully.
+PASS: Binary search passenger
+PASS: Merge sort passengers
+PASS: Linear search flight
+Booking successful. Reservation ID: 1. Reward +10 points.
+PASS: Booking created
+PASS: Reward points updated
